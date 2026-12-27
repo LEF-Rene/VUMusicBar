@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Balk 1 (Groen) -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M5,32 L10,32 L10,42 L5,42 Z" />
+
+    <!-- Balk 2 (Groen-Blauw) -->
+    <path
+        android:fillColor="#00B0FF"
+        android:pathData="M13.25,26 L18.25,26 L18.25,42 L13.25,42 Z" />
+
+    <!-- Balk 3 (Blauw) -->
+    <path
+        android:fillColor="#2979FF"
+        android:pathData="M21.5,20 L26.5,20 L26.5,42 L21.5,42 Z" />
+
+    <!-- Balk 4 (Paars-Rood) -->
+    <path
+        android:fillColor="#D500F9"
+        android:pathData="M29.75,13 L34.75,13 L34.75,42 L29.75,42 Z" />
+
+    <!-- Balk 5 (Rood) -->
+    <path
+        android:fillColor="#FF1744"
+        android:pathData="M38,6 L43,6 L43,42 L38,42 Z" />
+</vector>
